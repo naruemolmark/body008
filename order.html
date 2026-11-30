@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สั่งซื้อ | Body Scent</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html">BODY SCENT</a>
+      <ul class="nav__links">
+        <li><a href="index.html">หน้าแรก</a></li>
+        <li><a href="product.html">สินค้า</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <div class="section-head">
+          <h1 class="section-title">สั่งซื้อสินค้า</h1>
+          <p>กรอกข้อมูลสำหรับการติดต่อ แล้วกดยืนยันสั่งซื้อ เราจะติดต่อกลับเพื่อแจ้งรายละเอียดการชำระเงินและจัดส่ง</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <form id="orderForm" class="form-narrow">
+          <div class="field">
+            <label for="customerName">ชื่อลูกค้า <span class="required">*</span></label>
+            <input class="input" type="text" id="customerName" name="customerName" autocomplete="name" required>
+          </div>
+
+          <div class="field">
+            <label for="contact">เบอร์โทร / Line <span class="required">*</span></label>
+            <input class="input" type="text" id="contact" name="contact" autocomplete="tel" required>
+          </div>
+
+          <div class="field">
+            <label for="items">รายการสินค้า <span class="required">*</span></label>
+            <textarea class="textarea" id="items" name="items" rows="2" required></textarea>
+          </div>
+
+          <div class="field">
+            <label for="total">จำนวนเงินรวม (บาท) <span class="required">*</span></label>
+            <input class="input" type="number" id="total" name="total" min="0" step="any" inputmode="decimal" required>
+          </div>
+
+          <div class="field">
+            <label for="note">หมายเหตุ</label>
+            <textarea class="textarea" id="note" name="note" rows="3"></textarea>
+          </div>
+
+          <button class="btn btn--solid btn--block" type="submit">ยืนยันสั่งซื้อ</button>
+          <p class="form-hint">ต้องการสั่งสินค้าอื่น? <a class="link-line" href="product.html">กลับไปเลือกสินค้า</a></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div>
+          <a class="brand" href="index.html">BODY SCENT</a>
+          <p>น้ำหอมฉีดตัวและโรลออน</p>
+        </div>
+        <div>
+          <a href="product.html">สินค้าทั้งหมด</a>
+        </div>
+      </div>
+      <p class="footer__copy">&copy; Body Scent</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
